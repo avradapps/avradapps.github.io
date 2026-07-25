@@ -3,36 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avrad Apps</title>
-  <meta name="description" content="Official website for Avrad Apps mobile applications.">
+  <meta name="theme-color" content="#07140f">
+  <title>Avrad Apps — Useful apps, thoughtfully made</title>
+  <meta name="description" content="Avrad Apps creates useful, privacy-conscious mobile apps designed to work simply and reliably.">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <main class="page">
-    <header class="hero">
-      <p class="eyebrow">Avrad Apps</p>
-      <h1>Useful mobile apps built with care.</h1>
-      <p class="lead">This is the official website for Avrad Apps, including privacy policies and app advertising authorization information.</p>
-    </header>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Avrad Apps home">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Avrad Apps</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#apps">Apps</a>
+      <a href="#principles">Our approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <section class="section">
-      <h2>Apps</h2>
-      <div class="app-card">
-        <h3>Hindi Panchang - Hindu Calendar</h3>
-        <p>Offline Panchang, Hindu calendar, festivals, muhurat and rashifal information.</p>
-        <a href="/hindi-panchang/privacy-policy.html">Privacy Policy</a>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent Android studio</p>
+        <h1>Everyday apps.<br><span>Made thoughtfully.</span></h1>
+        <p class="lead">Focused mobile tools that are easy to understand, enjoyable to use, and respectful of your choices.</p>
+        <a class="primary-link" href="#apps">Explore our apps <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-core"><span>A</span></div>
+        <span class="spark spark-one"></span>
+        <span class="spark spark-two"></span>
+        <span class="spark spark-three"></span>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Advertising</h2>
-      <p>Authorized advertising sellers for Avrad Apps are listed in <a href="/app-ads.txt">app-ads.txt</a>.</p>
+    <section class="section" id="apps">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our apps</p>
+          <h2>Small tools with a clear purpose</h2>
+        </div>
+        <p>Each app is designed to do its job well without unnecessary complexity.</p>
+      </div>
+
+      <div class="app-grid">
+        <article class="app-card dartpals-card">
+          <div class="app-icon target-icon" aria-hidden="true"><span></span></div>
+          <p class="app-type">Games &amp; scoring</p>
+          <h3>DartPals</h3>
+          <p>Fast, friendly darts scoring for quick play, groups and teams—with local match history and shareable scorecards.</p>
+          <div class="app-features" aria-label="DartPals features">
+            <span>Works offline</span>
+            <span>Local history</span>
+          </div>
+          <a class="card-link" href="/dartpals/privacy-policy.html">Privacy Policy <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="app-card panchang-card">
+          <div class="app-icon calendar-icon" aria-hidden="true">ॐ</div>
+          <p class="app-type">Calendar &amp; culture</p>
+          <h3>Hindi Panchang</h3>
+          <p>Offline Hindu calendar with Panchang, festivals, muhurat and rashifal information in one accessible place.</p>
+          <div class="app-features" aria-label="Hindi Panchang features">
+            <span>Works offline</span>
+            <span>Daily guidance</span>
+          </div>
+          <a class="card-link" href="/hindi-panchang/privacy-policy.html">Privacy Policy <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
     </section>
 
-    <section class="section">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:avradgames@gmail.com">avradgames@gmail.com</a></p>
+    <section class="section principles" id="principles">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our approach</p>
+          <h2>Useful by design</h2>
+        </div>
+      </div>
+      <div class="principle-grid">
+        <article>
+          <span class="principle-number">01</span>
+          <h3>Clear and focused</h3>
+          <p>Every screen has a purpose, with straightforward controls and no needless complexity.</p>
+        </article>
+        <article>
+          <span class="principle-number">02</span>
+          <h3>Privacy-conscious</h3>
+          <p>We explain how each app handles information and keep device-local data local wherever practical.</p>
+        </article>
+        <article>
+          <span class="principle-number">03</span>
+          <h3>Built to last</h3>
+          <p>Lightweight experiences designed for reliable everyday use across a wide range of devices.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-panel" id="contact">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Questions or feedback?</h2>
+        <p>We would love to hear how our apps are working for you.</p>
+      </div>
+      <a class="contact-link" href="mailto:avradgames@gmail.com">avradgames@gmail.com <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="advertising-note" aria-label="Advertising information">
+      <p>Authorized advertising sellers for Avrad Apps are listed in <a href="/app-ads.txt">app-ads.txt</a>.</p>
     </section>
   </main>
+
+  <footer>
+    <a class="brand footer-brand" href="/">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Avrad Apps</span>
+    </a>
+    <p>© 2026 Avrad Apps. Built with care.</p>
+  </footer>
 </body>
 </html>
